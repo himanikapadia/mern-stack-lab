@@ -1,4 +1,4 @@
-# MERN Stack Lab 🚀:-
+# MERN Stack Lab 
 
 My hands-on learning journey in Full-Stack Web Development using the MERN Stack.
 
