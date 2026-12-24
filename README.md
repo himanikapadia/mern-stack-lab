@@ -1,6 +1,6 @@
-# MERN Stack Lab 🚀✨
+# MERN Stack Lab 🚀
 
-j
+
 My hands-on learning journey in Full-Stack Web Development using the MERN Stack.
 
 This repository documents my concepts, practical assignments, MongoDB queries, coding exercises, and mini-projects throughout my internship and self-learning journey.
